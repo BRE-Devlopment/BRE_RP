@@ -315,7 +315,7 @@
             <xsl:attribute name="stats_preset">infantry_human_150hp</xsl:attribute>
             <xsl:attribute name="armament_cost">0</xsl:attribute>
             
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="mp_cloth_tunic"/><Item id="mp_bandit_leather_water_flask"/><Item id="mp_bandit_envelope_dress_v2"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -327,7 +327,7 @@
             <xsl:attribute name="stats_preset">infantry_human_180hp</xsl:attribute>
             <xsl:attribute name="armament_cost">0</xsl:attribute>
             <Cost><Resource id="armaments" amount="10"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="sp_leather_apron"/><Item id="mp_vlandia_bandit_b"/><Item id="mp_vlandia_bandit_a"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -339,7 +339,7 @@
             <xsl:attribute name="stats_preset">infantry_human_210hp</xsl:attribute>
             <xsl:attribute name="armament_cost">0</xsl:attribute>
             <Cost><Resource id="armaments" amount="25"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="b2_bandit_0"/><Item id="b2_gambeson_0"/><Item id="mp_layered_leather_tunic"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -353,7 +353,7 @@
             <xsl:attribute name="stats_preset">infantry_human_150hp</xsl:attribute>
             <xsl:attribute name="armament_cost">15</xsl:attribute>
             
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="mp_vlandia_bandit_a"/><Item id="b2_bandit_0"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -365,7 +365,7 @@
             <xsl:attribute name="stats_preset">infantry_human_180hp</xsl:attribute>
             <xsl:attribute name="armament_cost">15</xsl:attribute>
             <Cost><Resource id="armaments" amount="10"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="b2_empire_warrior_padded_armor_e_2"/><Item id="b2_padded_coat_0"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -377,7 +377,7 @@
             <xsl:attribute name="stats_preset">infantry_human_210hp</xsl:attribute>
             <xsl:attribute name="armament_cost">15</xsl:attribute>
             <Cost><Resource id="armaments" amount="25"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="b2_templar_1"/><Item id="b2_templar_2"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -391,7 +391,7 @@
             <xsl:attribute name="stats_preset">infantry_human_150hp</xsl:attribute>
             <xsl:attribute name="armament_cost">20</xsl:attribute>
             
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="b2_empire_warrior_padded_armor_e_2"/><Item id="b2_padded_coat_0"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -403,7 +403,7 @@
             <xsl:attribute name="stats_preset">infantry_human_180hp</xsl:attribute>
             <xsl:attribute name="armament_cost">20</xsl:attribute>
             <Cost><Resource id="armaments" amount="10"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="b2_templar_3"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -415,7 +415,7 @@
             <xsl:attribute name="stats_preset">infantry_human_210hp</xsl:attribute>
             <xsl:attribute name="armament_cost">20</xsl:attribute>
             <Cost><Resource id="armaments" amount="25"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="sa_sacoat2"/><Item id="sa_sacoat1"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -429,7 +429,7 @@
             <xsl:attribute name="stats_preset">infantry_human_150hp</xsl:attribute>
             <xsl:attribute name="armament_cost">30</xsl:attribute>
             
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="b2_templar_3"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -441,7 +441,7 @@
             <xsl:attribute name="stats_preset">infantry_human_180hp</xsl:attribute>
             <xsl:attribute name="armament_cost">30</xsl:attribute>
             <Cost><Resource id="armaments" amount="10"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="sa_sacoat3"/><Item id="b2_coat_of_plates_over_mail"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -453,7 +453,7 @@
             <xsl:attribute name="stats_preset">infantry_human_210hp</xsl:attribute>
             <xsl:attribute name="armament_cost">30</xsl:attribute>
             <Cost><Resource id="armaments" amount="25"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="sa_coat_of_plates1_c"/><Item id="sa_coat_of_plates5_c"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -465,7 +465,7 @@
             <xsl:attribute name="stats_preset">infantry_human_240hp</xsl:attribute>
             <xsl:attribute name="armament_cost">30</xsl:attribute>
             <Cost><Resource id="armaments" amount="45"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="sa_coat_of_plates4_c"/><Item id="sa_coat_of_plates3_c"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -479,7 +479,7 @@
             <xsl:attribute name="stats_preset">cavalry_human_150hp</xsl:attribute>
             <xsl:attribute name="armament_cost">25</xsl:attribute>
             <Cost><Resource id="warhorses" amount="1"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="mp_layered_leather_tunic"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -491,7 +491,7 @@
             <xsl:attribute name="stats_preset">cavalry_human_180hp</xsl:attribute>
             <xsl:attribute name="armament_cost">25</xsl:attribute>
             <Cost><Resource id="armaments" amount="10"/><Resource id="warhorses" amount="1"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="mp_leather_scale_armor"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -503,7 +503,7 @@
             <xsl:attribute name="stats_preset">cavalry_human_210hp</xsl:attribute>
             <xsl:attribute name="armament_cost">25</xsl:attribute>
             <Cost><Resource id="armaments" amount="25"/><Resource id="warhorses" amount="1"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="mp_studded_leather_over_aketon"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -528,7 +528,7 @@
             <xsl:attribute name="stats_preset">cavalry_human_150hp</xsl:attribute>
             <xsl:attribute name="armament_cost">30</xsl:attribute>
             <Cost><Resource id="warhorses" amount="1"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="mp_leather_scale_armor"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -540,7 +540,7 @@
             <xsl:attribute name="stats_preset">cavalry_human_180hp</xsl:attribute>
             <xsl:attribute name="armament_cost">30</xsl:attribute>
             <Cost><Resource id="armaments" amount="10"/><Resource id="warhorses" amount="1"/></Cost>
-            <xsl:apply-templates select="node()[not(self::Cost)]"/>
+            <xsl:for-each select="node()[not(self::Cost)]"><xsl:choose><xsl:when test="self::Equipment"><Equipment><xsl:apply-templates select="@*"/><xsl:for-each select="node()"><xsl:choose><xsl:when test="self::Body"><Body><Item id="mp_studded_leather_over_aketon"/></Body></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each></Equipment></xsl:when><xsl:otherwise><xsl:apply-templates select="."/></xsl:otherwise></xsl:choose></xsl:for-each>
             <UsableWeaponGroups>
                 <WeaponGroup id="human"/>
             </UsableWeaponGroups>
@@ -4176,7 +4176,32 @@
             <Item id="b2_kettle_2_cap"/>
         </Head>
     </xsl:template>
+    <xsl:template match="UnitClass[@id='man_at_arms_moussillon']/Equipment/Head">
+        <Head>
+            <Item id="b2_flattop_helmet_0"/>
+            <Item id="b2_flattop_helmet_1"/>
+            <Item id="b2_kettle_helmet_0"/>
+            <Item id="b2_kettle_helmet_1"/>
+            <Item id="b2_kettle_helmet_2"/>
+            <Item id="b2_kettle_helmet_3"/>
+            <Item id="b2_kettle_helmet_4"/>
+            <Item id="b2_kettle_helmet_5"/>
+            <Item id="b2_kettle_0_cap"/>
+            <Item id="b2_kettle_1_cap"/>
+            <Item id="b2_kettle_2_cap"/>
+        </Head>
+    </xsl:template>
     <xsl:template match="UnitClass[@id='sergeant_at_arms']/Equipment/Head">
+        <Head>
+            <Item id="b3_sergeant_noflag_kettle_helmet_painted" disable_randomize="true"/>
+            <Item id="b3_sergeant_noflag_flattop_helmet_painted" disable_randomize="true"/>
+            <Item id="b3_dizinier_kettle" disable_randomize="true"/>
+            <Item id="b3_dizinier_kettle_painted" disable_randomize="true"/>
+            <Item id="b3_dizinier_flattop" disable_randomize="true"/>
+            <Item id="b3_dizinier_flattop_painted" disable_randomize="true"/>
+        </Head>
+    </xsl:template>
+    <xsl:template match="UnitClass[@id='sergeant_at_arms_moussillon']/Equipment/Head">
         <Head>
             <Item id="b3_sergeant_noflag_kettle_helmet_painted" disable_randomize="true"/>
             <Item id="b3_sergeant_noflag_flattop_helmet_painted" disable_randomize="true"/>
@@ -4195,7 +4220,22 @@
             <Item id="b2_faceplate_mail"/>
         </Head>
     </xsl:template>
+    <xsl:template match="UnitClass[@id='captain_moussillon']/Equipment/Head">
+        <Head>
+            <Item id="sa_vlandian_helm_with_faceplate"/>
+            <Item id="sa_vlandian_helm_with_faceplate_painted"/>
+            <Item id="sa_vlandian_helm_with_faceplate_brass"/>
+            <Item id="sa_fluted_helm_with_faceplate"/>
+            <Item id="b2_faceplate_mail"/>
+        </Head>
+    </xsl:template>
     <xsl:template match="UnitClass[@id='mounted_sergeant']/Equipment/Head">
+        <Head>
+            <Item id="b2_norman_helmet_0"/>
+            <Item id="b2_norman_helmet_1"/>
+        </Head>
+    </xsl:template>
+    <xsl:template match="UnitClass[@id='mounted_sergeant_moussillon']/Equipment/Head">
         <Head>
             <Item id="b2_norman_helmet_0"/>
             <Item id="b2_norman_helmet_1"/>
