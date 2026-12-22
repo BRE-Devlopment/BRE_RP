@@ -238,4 +238,55 @@
 	    knockdown_resistant="true"
 	    shield_damage_multiplier="1.5"
     	stagger_treshold_damage="60.0"/>
+	<StatsPreset
+		id="infantry_human_180hp"
+		name="Medium"
+	    armor="50"
+	    hitpoints="180"
+	    movement_speed="0.80"
+	    combat_movement_speed="0.9"
+	    acceleration="2.4"/>
+	<StatsPreset
+		id="infantry_human_210hp"
+		name="Heavy"
+	    armor="50"
+	    hitpoints="210"
+	    movement_speed="0.80"
+	    combat_movement_speed="0.9"
+	    acceleration="2.4"/>
+	<StatsPreset
+		id="infantry_human_240hp"
+		name="Elite"
+	    armor="50"
+	    hitpoints="240"
+	    movement_speed="0.80"
+	    combat_movement_speed="0.9"
+	    acceleration="2.4"/>
+	<StatsPreset
+		id="cavalry_human_180hp"
+		name="Medium"
+	    armor="50"
+	    hitpoints="180"
+	    movement_speed="0.80"
+	    combat_movement_speed="0.9"
+	    acceleration="2.4"
+	    mounted_missile_protection="true"/>
+	<StatsPreset
+		id="cavalry_human_210hp"
+		name="Heavy"
+	    armor="50"
+	    hitpoints="210"
+	    movement_speed="0.80"
+	    combat_movement_speed="0.9"
+	    acceleration="2.4"
+	    mounted_missile_protection="true"/>
+	<StatsPreset
+		id="cavalry_human_240hp"
+		name="Elite"
+	    armor="50"
+	    hitpoints="240"
+	    movement_speed="0.80"
+	    combat_movement_speed="0.9"
+	    acceleration="2.4"
+	    mounted_missile_protection="true"/>
 </StatsPresets>
