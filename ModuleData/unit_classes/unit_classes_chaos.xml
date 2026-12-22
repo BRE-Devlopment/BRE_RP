@@ -107,6 +107,9 @@
 		stats_preset="infantry_marauder_250hp"
     	premade_bodyproperties="marauder"
 		armament_cost="20">
+		<Cost>
+			<Resource id="skulls" amount="12"/>
+		</Cost>
 	    <UsableWeaponGroups>
 	      	<WeaponGroup id="human"/>
 	    </UsableWeaponGroups>
@@ -161,6 +164,9 @@
 	    premade_bodyproperties="marauder_chieftain"
 	    selection_screen_character_size="1.06"
 		armament_cost="20">
+		<Cost>
+			<Resource id="skulls" amount="12"/>
+		</Cost>
 	    <UsableWeaponGroups>
 	      	<WeaponGroup id="human"/>
 	    </UsableWeaponGroups>
@@ -207,6 +213,9 @@
 	    premade_bodyproperties="chaos_warrior"
 	    selection_screen_character_size="1.19"
 		armament_cost="45">
+		<Cost>
+			<Resource id="skulls" amount="35"/>
+		</Cost>
 	    <UsableWeaponGroups>
       		<WeaponGroup id="chaos_warrior"/>
 	    </UsableWeaponGroups>
@@ -268,6 +277,9 @@
 	    premade_bodyproperties="chaos_chosen"
 	    selection_screen_character_size="1.265"
 		armament_cost="65">
+		<Cost>
+			<Resource id="skulls" amount="45"/>
+		</Cost>
 	    <UsableWeaponGroups>
       		<WeaponGroup id="chaos_warrior"/>
 	    </UsableWeaponGroups>
@@ -303,6 +315,9 @@
 		character="human_archer"
 		stats_preset="archer_human_150hp"
 		armament_cost="15">
+		<Cost>
+			<Resource id="skulls" amount="25"/>
+		</Cost>
 	    <UsableWeaponGroups>
 	      	<WeaponGroup id="human_archer"/>
 	      	<WeaponGroup id="human"/>
@@ -354,6 +369,9 @@
 		stats_preset="cavalry_marauder_250hp"
     	premade_bodyproperties="marauder"
 		armament_cost="20">
+		<Cost>
+			<Resource id="skulls" amount="30"/>
+		</Cost>
 	    <UsableWeaponGroups>
 	      	<WeaponGroup id="human"/>
 	    </UsableWeaponGroups>
@@ -413,6 +431,9 @@
     	premade_bodyproperties="marauder_chieftain"
     	selection_screen_character_size="1.06"
 		armament_cost="20">
+		<Cost>
+			<Resource id="skulls" amount="30"/>
+		</Cost>
 	    <UsableWeaponGroups>
 	      	<WeaponGroup id="human"/>
 	    </UsableWeaponGroups>
@@ -593,6 +614,9 @@
 	    premade_bodyproperties="troll"
 	    selection_screen_character_size="2.0"
 		armament_cost="0">
+		<Cost>
+			<Resource id="skulls" amount="250"/>
+		</Cost>
 	    <UsableWeaponGroups>
 	      	<WeaponGroup id="troll"/>
 	    </UsableWeaponGroups>
